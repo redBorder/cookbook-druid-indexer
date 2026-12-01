@@ -1,6 +1,17 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 1.2.0
+
+  - Miguel Negrón
+    - [fdb4eac] Merge pull request #27 from redBorder/improvement/#27281_redborder_nmsp_mobility_pipeline
+  - manegron
+    - [fdb4eac] Merge pull request #27 from redBorder/improvement/#27281_redborder_nmsp_mobility_pipeline
+    - [0ed4307] Merge branch 'development' into improvement/#27281_redborder_nmsp_mobility_pipeline
+    - [61f4fb3] add missing metrics
+  - David Vanhoucke
+    - [8d9951e] add mobility dimensions and metrics
+
 ## 1.1.0
 
   - nilsver
