@@ -1,6 +1,14 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [ab59dbf] Merge pull request #28 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [ab59dbf] Merge pull request #28 from redBorder/improvement/#27292_remove_consul
+    - [9b6692b] Remove consul dependencies
+
 ## 1.2.0
 
   - Miguel Negrón
