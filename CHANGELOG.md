@@ -1,6 +1,11 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.1.0
+
+  - Miguel Negrón
+    - [052ffed] Merge pull request #29 from redBorder/feature/threat_intelligence_detections
+
 ## 2.0.0
 
   - Miguel Negrón
