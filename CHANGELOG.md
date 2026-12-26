@@ -5,9 +5,6 @@ cookbook-druid-indexer CHANGELOG
 
   - Miguel Negrón
     - [052ffed] Merge pull request #29 from redBorder/feature/threat_intelligence_detections
-  - manegron
-    - [052ffed] Merge pull request #29 from redBorder/feature/threat_intelligence_detections
-    - [22b99fc] Add the rb_ti datasource and the threat intelligence dimensions
 
 ## 2.0.0
 
