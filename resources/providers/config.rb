@@ -84,7 +84,7 @@ action :add do
           sensor_name sensor_uuid service_provider service_provider_uuid src_map tcp_flags tos type url
           wan_interface_description wan_interface_name wan_ip wan_ip_as_name wan_ip_country_code wan_ip_map wan_ip_net_name
           wan_l4_port wan_name wan_vlan wireless_id ti_category ti_average_score ti_policy_name ti_policy_id
-          ti_indicators wireless_operator wireless_station zone zone_uuid client_asset_type device_id device_name device_role
+          ti_indicators ti_sources wireless_operator wireless_station zone zone_uuid client_asset_type device_id device_name device_role
           ja4 tls_version tcp_rtt is_open_port os client_app client_type is_bot is_threat
           flow_state http_method http_status_code
         ),
@@ -119,6 +119,7 @@ action :add do
           namespace deployment market organization campus building floor floor_uuid conversation iplen_range l4_proto
           sensor_name scatterplot src_net_name dst_net_name tos service_provider_uuid namespace_uuid market_uuid
           organization_uuid campus_uuid building_uuid deployment_uuid incident_uuid event_uuid
+          ti_category ti_average_score ti_policy_name ti_policy_id ti_indicators ti_sources
         ),
         dimensions_exclusions: %w(payload),
         metrics: [
@@ -130,7 +131,7 @@ action :add do
         dimensions: %w(
           pri pri_text syslogfacility syslogfacility_text syslogseverity syslogseverity_text hostname fromhost_ip
           app_name sensor_name proxy_uuid message status ti_category ti_average_score ti_policy_name ti_policy_id
-          ti_indicators category source target sensor_uuid service_provider service_provider_uuid namespace namespace_uuid
+          ti_indicators ti_sources category source target sensor_uuid service_provider service_provider_uuid namespace namespace_uuid
           deployment deployment_uuid market market_uuid organization organization_uuid campus campus_uuid building
           building_uuid floor floor_uuid action incident_uuid alarm_id alarm_name alarm_product_type alarm_condition
           alarm_user alarm_severity lan_ip wan_ip wireless_station asset_ip_address asset_mac_address
@@ -210,11 +211,28 @@ action :add do
           namespace namespace_uuid organization organization_uuid probe_hash_score probe_ip_score probe_url_score
           proxy_ip score sensor_name sensor_uuid service_provider service_provider_uuid sha256 src status type url
           url_probe_score url_score wan_ip incident_uuid priority message
+          ti_category ti_average_score ti_policy_name ti_policy_id ti_indicators ti_sources
         ),
         dimensions_exclusions: [],
         metrics: [
           { type: 'count', name: 'events' },
           { type: 'hyperUnique', name: 'files', fieldName: 'hash' },
+        ],
+      },
+      # Threat intelligence detections: one per matched indicator (vortex, ti pipeline)
+      'rb_ti': {
+        dimensions: %w(
+          ti_policy_id ti_policy_name ti_type ti_value ti_field ti_score ti_sources ti_datasource
+          sensor_name sensor_uuid type src dst src_port dst_port l4_proto lan_ip wan_ip host url sha256 hash
+          file_name email_id email_sender email_destination msg sig_id source target fromhost_ip
+          application_id_name direction action client_mac incident_uuid service_provider service_provider_uuid
+          namespace namespace_uuid organization organization_uuid deployment deployment_uuid market market_uuid
+          campus campus_uuid building building_uuid floor floor_uuid
+        ),
+        dimensions_exclusions: [],
+        metrics: [
+          { type: 'count', name: 'events' },
+          { type: 'hyperUnique', name: 'indicators', fieldName: 'ti_value' },
         ],
       },
     }
