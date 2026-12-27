@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.2.0
+
+  - Miguel Negrón
+    - [bec0e2c] Merge pull request #30 from redBorder/feature/rb_cep_datasource
+  - manegron
+    - [ff8d828] Add the rb_cep datasource of the redborder-cep detections
+
 ## 2.1.0
 
   - Miguel Negrón
