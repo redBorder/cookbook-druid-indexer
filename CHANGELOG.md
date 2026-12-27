@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.3.0
+
+  - Miguel Negrón
+    - [9d18c69] Merge pull request #31 from redBorder/feature/cep_detection_window
+  - manegron
+    - [7c500a9] Keep the window of the events of the correlation detections
+
 ## 2.2.0
 
   - Miguel Negrón
