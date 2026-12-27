@@ -235,6 +235,20 @@ action :add do
           { type: 'hyperUnique', name: 'indicators', fieldName: 'ti_value' },
         ],
       },
+      # Detections of the rules of redborder-cep (vortex, cep pipeline): one per detection
+      'rb_cep': {
+        dimensions: %w(
+          detection name severity rule_id src dst sensor_name sensor_uuid message incident_uuid incident_source
+          service_provider service_provider_uuid namespace namespace_uuid organization organization_uuid
+          deployment deployment_uuid market market_uuid campus campus_uuid building building_uuid floor floor_uuid
+        ),
+        dimensions_exclusions: [],
+        metrics: [
+          { type: 'count', name: 'events' },
+          { type: 'longSum', name: 'sum_count', fieldName: 'count' },
+          { type: 'hyperUnique', name: 'sources', fieldName: 'src' },
+        ],
+      },
     }
 
     tasks.map! do |task|
