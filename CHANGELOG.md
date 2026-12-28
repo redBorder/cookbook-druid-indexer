@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.4.0
+
+  - Miguel Negrón
+    - [55a9590] Merge pull request #32 from redBorder/feature/malware_original_src
+  - manegron
+    - [cfaba47] Keep the original client of the mails in rb_malware
+
 ## 2.3.0
 
   - Miguel Negrón
