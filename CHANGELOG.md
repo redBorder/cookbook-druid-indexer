@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.4.1
+
+  - Miguel Negrón
+    - [d363599] Merge pull request #33 from redBorder/feature/sbom
+  - manegron
+    - [d363599] Generate the SBOM and the vulnerability report of each release
+
 ## 2.4.0
 
   - Miguel Negrón
