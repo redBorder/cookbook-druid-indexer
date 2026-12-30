@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.4.2
+
+  - Miguel Negrón
+    - [d82e62e] Merge pull request #34 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [21b679c] Pin the CI tools and restrict the workflow token
+
 ## 2.4.1
 
   - Miguel Negrón
