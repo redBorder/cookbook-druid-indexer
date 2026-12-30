@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.4.4
+
+  - Miguel Negrón
+    - [90075d5] Merge pull request #39 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [b19fbf1] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.4.3
 
   - Miguel Negrón
