@@ -1,6 +1,13 @@
 cookbook-druid-indexer CHANGELOG
 ===============
 
+## 2.4.3
+
+  - Miguel Negrón
+    - [2c61b92] Merge pull request #38 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [b29aa14] Update the pinned actions to their Node 24 versions
+
 ## 2.4.2
 
   - Miguel Negrón
